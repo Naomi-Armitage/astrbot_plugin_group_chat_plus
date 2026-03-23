@@ -14,9 +14,7 @@
 
 import random
 import json
-import os
 from typing import Optional, Tuple, Dict, List, Any
-from pypinyin import Style, pinyin
 
 from astrbot.api.all import logger
 
